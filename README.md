@@ -113,3 +113,9 @@ Web Page Screenshort:<img width="1600" height="905" alt="image" src="https://git
 
 Deployed :Available at your primary URL https://financial-debt-relief-platform-1.onrender.com
 backend:https://financial-debt-relief-platform.onrender.com
+
+---
+## Team Attribution & Original Repository
+- **Original Repository:** https://github.com/Amrutha-Mannem/Financial-debt-relief-platform
+- **Contributors:** Republished with team permission, preserving full commit history and original credits.
+
